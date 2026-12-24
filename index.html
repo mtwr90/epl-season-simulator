@@ -1237,7 +1237,7 @@
             </div>
 
             <div class="how-footer">
-                <p>Standings data sourced from football-data.org as of Dec 23, 2026. Only remaining fixtures (matchweeks 17&ndash;38) are available for simulation.</p>
+                <p>Standings data sourced from football-data.org as of Dec 24, 2026. Only remaining fixtures (matchweeks 17&ndash;38) are available for simulation.</p>
                 <p>Match probabilities are statistical estimates based on 2025-26 season performance data using a Poisson distribution model.</p>
             </div>
         </div>
@@ -1323,7 +1323,7 @@
         let simulatedResults = {};
         let currentMatchweek = null;
 
-        // Baked-in data from football-data.org API (fetched Dec 23, 2026)
+        // Baked-in data from football-data.org API (fetched Dec 24, 2026)
         const BAKED_DATA = {
             standings: [
                 { id: 57, name: "Arsenal FC", shortName: "Arsenal", crest: "https://crests.football-data.org/57.png", p: 16, w: 11, d: 4, l: 1, gf: 28, ga: 14, gd: 14, pts: 37 },
@@ -1346,6 +1346,7 @@
                 { id: 354, name: "Crystal Palace FC", shortName: "Crystal Palace", crest: "https://crests.football-data.org/354.png", p: 16, w: 3, d: 3, l: 10, gf: 22, ga: 38, gd: -16, pts: 12 },
                 { id: 349, name: "Ipswich Town FC", shortName: "Ipswich Town", crest: "https://crests.football-data.org/349.png", p: 16, w: 3, d: 3, l: 10, gf: 18, ga: 35, gd: -17, pts: 12 },
                 { id: 66, name: "Manchester United FC", shortName: "Man United", crest: "https://crests.football-data.org/66.png", p: 16, w: 2, d: 5, l: 9, gf: 21, ga: 35, gd: -14, pts: 11 }
+
 
 
 
@@ -1673,20 +1674,20 @@
                 { matchday: 23, date: "2027-01-30", homeId: 58, homeName: "Aston Villa FC", homeShort: "Aston Villa", homeCrest: "https://crests.football-data.org/58.png", awayId: 349, awayName: "Ipswich Town FC", awayShort: "Ipswich Town", awayCrest: "https://crests.football-data.org/349.png", probW: 0.60, probD: 0.20, probL: 0.20 },
                 { matchday: 23, date: "2027-01-30", homeId: 61, homeName: "Chelsea FC", homeShort: "Chelsea", homeCrest: "https://crests.football-data.org/61.png", awayId: 351, awayName: "Nottingham Forest FC", awayShort: "Nottingham", awayCrest: "https://crests.football-data.org/351.png", probW: 0.56, probD: 0.20, probL: 0.24 },
                 { matchday: 23, date: "2027-02-01", homeId: 402, homeName: "Brentford FC", homeShort: "Brentford", homeCrest: "https://crests.football-data.org/402.png", awayId: 66, awayName: "Manchester United FC", awayShort: "Man United", awayCrest: "https://crests.football-data.org/66.png", probW: 0.76, probD: 0.15, probL: 0.09 },
-                { matchday: 24, date: "2027-02-06", homeId: 57, homeName: "Arsenal FC", homeShort: "Arsenal", homeCrest: "https://crests.football-data.org/57.png", awayId: 64, awayName: "Liverpool FC", awayShort: "Liverpool", awayCrest: "https://crests.football-data.org/64.png", probW: 0.52, probD: 0.24, probL: 0.24 },
                 { matchday: 24, date: "2027-02-06", homeId: 71, homeName: "Sunderland AFC", homeShort: "Sunderland", homeCrest: "https://crests.football-data.org/71.png", awayId: 58, awayName: "Aston Villa FC", awayShort: "Aston Villa", awayCrest: "https://crests.football-data.org/58.png", probW: 0.10, probD: 0.18, probL: 0.72 },
                 { matchday: 24, date: "2027-02-06", homeId: 66, homeName: "Manchester United FC", homeShort: "Man United", homeCrest: "https://crests.football-data.org/66.png", awayId: 61, awayName: "Chelsea FC", awayShort: "Chelsea", awayCrest: "https://crests.football-data.org/61.png", probW: 0.33, probD: 0.18, probL: 0.49 },
+                { matchday: 24, date: "2027-02-07", homeId: 57, homeName: "Arsenal FC", homeShort: "Arsenal", homeCrest: "https://crests.football-data.org/57.png", awayId: 64, awayName: "Liverpool FC", awayShort: "Liverpool", awayCrest: "https://crests.football-data.org/64.png", probW: 0.52, probD: 0.24, probL: 0.24 },
+                { matchday: 25, date: "2027-02-09", homeId: 58, homeName: "Aston Villa FC", homeShort: "Aston Villa", homeCrest: "https://crests.football-data.org/58.png", awayId: 1044, awayName: "AFC Bournemouth", awayShort: "Bournemouth", awayCrest: "https://crests.football-data.org/bournemouth.png", probW: 0.39, probD: 0.22, probL: 0.39 },
+                { matchday: 25, date: "2027-02-09", homeId: 66, homeName: "Manchester United FC", homeShort: "Man United", homeCrest: "https://crests.football-data.org/66.png", awayId: 397, awayName: "Brighton & Hove Albion FC", awayShort: "Brighton Hove", awayCrest: "https://crests.football-data.org/397.png", probW: 0.16, probD: 0.18, probL: 0.66 },
                 { matchday: 25, date: "2027-02-10", homeId: 1076, homeName: "Coventry City FC", homeShort: "Coventry City", homeCrest: "https://crests.football-data.org/1076.png", awayId: 64, awayName: "Liverpool FC", awayShort: "Liverpool", awayCrest: "https://crests.football-data.org/64.png", probW: 0.13, probD: 0.16, probL: 0.71 },
-                { matchday: 25, date: "2027-02-10", homeId: 58, homeName: "Aston Villa FC", homeShort: "Aston Villa", homeCrest: "https://crests.football-data.org/58.png", awayId: 1044, awayName: "AFC Bournemouth", awayShort: "Bournemouth", awayCrest: "https://crests.football-data.org/bournemouth.png", probW: 0.39, probD: 0.22, probL: 0.39 },
                 { matchday: 25, date: "2027-02-10", homeId: 67, homeName: "Newcastle United FC", homeShort: "Newcastle", homeCrest: "https://crests.football-data.org/67.png", awayId: 61, awayName: "Chelsea FC", awayShort: "Chelsea", awayCrest: "https://crests.football-data.org/61.png", probW: 0.35, probD: 0.23, probL: 0.42 },
-                { matchday: 25, date: "2027-02-10", homeId: 66, homeName: "Manchester United FC", homeShort: "Man United", homeCrest: "https://crests.football-data.org/66.png", awayId: 397, awayName: "Brighton & Hove Albion FC", awayShort: "Brighton Hove", awayCrest: "https://crests.football-data.org/397.png", probW: 0.16, probD: 0.18, probL: 0.66 },
                 { matchday: 26, date: "2027-02-20", homeId: 61, homeName: "Chelsea FC", homeShort: "Chelsea", homeCrest: "https://crests.football-data.org/61.png", awayId: 349, awayName: "Ipswich Town FC", awayShort: "Ipswich Town", awayCrest: "https://crests.football-data.org/349.png", probW: 0.73, probD: 0.14, probL: 0.13 },
-                { matchday: 26, date: "2027-02-20", homeId: 64, homeName: "Liverpool FC", homeShort: "Liverpool", homeCrest: "https://crests.football-data.org/64.png", awayId: 322, awayName: "Hull City AFC", awayShort: "Hull City", awayCrest: "https://crests.football-data.org/322.png", probW: 0.39, probD: 0.31, probL: 0.30 },
-                { matchday: 26, date: "2027-02-20", homeId: 351, homeName: "Nottingham Forest FC", homeShort: "Nottingham", homeCrest: "https://crests.football-data.org/351.png", awayId: 66, awayName: "Manchester United FC", awayShort: "Man United", awayCrest: "https://crests.football-data.org/66.png", probW: 0.54, probD: 0.29, probL: 0.17 },
                 { matchday: 26, date: "2027-02-20", homeId: 341, homeName: "Leeds United FC", homeShort: "Leeds United", homeCrest: "https://crests.football-data.org/341.png", awayId: 58, awayName: "Aston Villa FC", awayShort: "Aston Villa", awayCrest: "https://crests.football-data.org/58.png", probW: 0.58, probD: 0.23, probL: 0.19 },
-                { matchday: 27, date: "2027-02-27", homeId: 66, homeName: "Manchester United FC", homeShort: "Man United", homeCrest: "https://crests.football-data.org/66.png", awayId: 57, awayName: "Arsenal FC", awayShort: "Arsenal", awayCrest: "https://crests.football-data.org/57.png", probW: 0.18, probD: 0.21, probL: 0.61 },
-                { matchday: 27, date: "2027-02-27", homeId: 58, homeName: "Aston Villa FC", homeShort: "Aston Villa", homeCrest: "https://crests.football-data.org/58.png", awayId: 61, awayName: "Chelsea FC", awayShort: "Chelsea", awayCrest: "https://crests.football-data.org/61.png", probW: 0.39, probD: 0.22, probL: 0.39 },
+                { matchday: 26, date: "2027-02-21", homeId: 64, homeName: "Liverpool FC", homeShort: "Liverpool", homeCrest: "https://crests.football-data.org/64.png", awayId: 322, awayName: "Hull City AFC", awayShort: "Hull City", awayCrest: "https://crests.football-data.org/322.png", probW: 0.39, probD: 0.31, probL: 0.30 },
+                { matchday: 26, date: "2027-02-21", homeId: 351, homeName: "Nottingham Forest FC", homeShort: "Nottingham", homeCrest: "https://crests.football-data.org/351.png", awayId: 66, awayName: "Manchester United FC", awayShort: "Man United", awayCrest: "https://crests.football-data.org/66.png", probW: 0.54, probD: 0.29, probL: 0.17 },
                 { matchday: 27, date: "2027-02-27", homeId: 73, homeName: "Tottenham Hotspur FC", homeShort: "Tottenham", homeCrest: "https://crests.football-data.org/73.png", awayId: 64, awayName: "Liverpool FC", awayShort: "Liverpool", awayCrest: "https://crests.football-data.org/64.png", probW: 0.29, probD: 0.28, probL: 0.43 },
+                { matchday: 27, date: "2027-02-28", homeId: 58, homeName: "Aston Villa FC", homeShort: "Aston Villa", homeCrest: "https://crests.football-data.org/58.png", awayId: 61, awayName: "Chelsea FC", awayShort: "Chelsea", awayCrest: "https://crests.football-data.org/61.png", probW: 0.39, probD: 0.22, probL: 0.39 },
+                { matchday: 27, date: "2027-02-28", homeId: 66, homeName: "Manchester United FC", homeShort: "Man United", homeCrest: "https://crests.football-data.org/66.png", awayId: 57, awayName: "Arsenal FC", awayShort: "Arsenal", awayCrest: "https://crests.football-data.org/57.png", probW: 0.18, probD: 0.21, probL: 0.61 },
                 { matchday: 28, date: "2027-03-03", homeId: 71, homeName: "Sunderland AFC", homeShort: "Sunderland", homeCrest: "https://crests.football-data.org/71.png", awayId: 66, awayName: "Manchester United FC", awayShort: "Man United", awayCrest: "https://crests.football-data.org/66.png", probW: 0.37, probD: 0.32, probL: 0.31 },
                 { matchday: 28, date: "2027-03-03", homeId: 64, homeName: "Liverpool FC", homeShort: "Liverpool", homeCrest: "https://crests.football-data.org/64.png", awayId: 58, awayName: "Aston Villa FC", awayShort: "Aston Villa", awayCrest: "https://crests.football-data.org/58.png", probW: 0.30, probD: 0.25, probL: 0.45 },
                 { matchday: 28, date: "2027-03-03", homeId: 61, homeName: "Chelsea FC", homeShort: "Chelsea", homeCrest: "https://crests.football-data.org/61.png", awayId: 1076, awayName: "Coventry City FC", awayShort: "Coventry City", awayCrest: "https://crests.football-data.org/1076.png", probW: 0.78, probD: 0.14, probL: 0.08 },
@@ -1729,6 +1730,7 @@
                 { matchday: 38, date: "2027-05-30", homeId: 58, homeName: "Aston Villa FC", homeShort: "Aston Villa", homeCrest: "https://crests.football-data.org/58.png", awayId: 73, awayName: "Tottenham Hotspur FC", awayShort: "Tottenham", awayCrest: "https://crests.football-data.org/73.png", probW: 0.38, probD: 0.33, probL: 0.29 },
                 { matchday: 38, date: "2027-05-30", homeId: 66, homeName: "Manchester United FC", homeShort: "Man United", homeCrest: "https://crests.football-data.org/66.png", awayId: 63, awayName: "Fulham FC", awayShort: "Fulham", awayCrest: "https://crests.football-data.org/63.png", probW: 0.38, probD: 0.25, probL: 0.37 },
                 { matchday: 38, date: "2027-05-30", homeId: 61, homeName: "Chelsea FC", homeShort: "Chelsea", homeCrest: "https://crests.football-data.org/61.png", awayId: 402, awayName: "Brentford FC", awayShort: "Brentford", awayCrest: "https://crests.football-data.org/402.png", probW: 0.25, probD: 0.20, probL: 0.55 }
+
 
 
 
